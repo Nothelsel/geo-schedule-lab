@@ -1,0 +1,38 @@
+real stake 423947402653907012
+stake 3% floor 0.05: need 2.06% of real stake from neighbours -> radius 6306 km (last metro SIN)
+stake 3% floor 0.10: need 7.22% of real stake from neighbours -> radius 7821 km (last metro TYO)
+stake 3% floor 0.15: need 12.37% of real stake from neighbours -> radius 12564 km (last metro ?)
+stake 5% floor 0.05: radius 0 (own stake >= floor)
+stake 5% floor 0.10: need 5.26% of real stake from neighbours -> radius 7818 km (last metro TYO)
+stake 5% floor 0.15: need 10.53% of real stake from neighbours -> radius 12074 km (last metro LAX)
+stake 8% floor 0.05: radius 0 (own stake >= floor)
+stake 8% floor 0.10: need 2.17% of real stake from neighbours -> radius 6306 km (last metro SIN)
+stake 8% floor 0.15: need 7.61% of real stake from neighbours -> radius 7826 km (last metro TYO)
+cumulative real stake share by metro from Sydney (first crossing 12%):
+  SIN    6298 km cum 3.56%
+  HKG    7370 km cum 4.26%
+  ?      7790 km cum 100.00%
+  OSA    7797 km cum 4.41%
+  TYO    7817 km cum 9.10%
+  ICN    8328 km cum 9.79%
+  BUE   11801 km cum 9.84%
+  SJC   11962 km cum 10.22%
+  LAX   12067 km cum 11.93%
+  SEA   12467 km cum 12.05%
+  SLC   12886 km cum 13.88%
+  QRO   12920 km cum 14.01%
+  GRU   13356 km cum 14.69%
+  DFW   13819 km cum 14.99%
+stake by metro (first 12 nearest):
+  SIN    6298 km stake 3.56%
+  HKG    7370 km stake 0.71%
+  ?      7790 km stake 7.00%
+  OSA    7797 km stake 0.07%
+  TYO    7817 km stake 4.69%
+  ICN    8328 km stake 0.69%
+  BUE   11801 km stake 0.05%
+  SJC   11962 km stake 0.33%
+  LAX   12067 km stake 1.71%
+  SEA   12467 km stake 0.07%
+  SLC   12886 km stake 0.35%
+  QRO   12920 km stake 0.13%

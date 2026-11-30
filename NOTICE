@@ -1,0 +1,42 @@
+geo-schedule-lab
+Copyright 2026 the geo-schedule-lab authors. Code: Apache-2.0 (see LICENSE).
+
+Third-party data
+----------------
+
+IP Geolocation by DB-IP (https://db-ip.com)
+
+The committed snapshot (snapshots/epoch-1101/) and the report derived from it
+(docs/data.md) contain location, city, country, ASN and AS organisation data
+taken from the DB-IP Lite databases:
+
+  - DB-IP IP to City Lite, 2026-11 edition
+    https://db-ip.com/db/download/ip-to-city-lite
+    file dbip-city-lite-2026-11.csv.gz
+    sha256 f796ba4f3e999259080cc90fb695633bc22c524b1e72e804c96029a79dc1f637
+  - DB-IP IP to ASN Lite, 2026-11 edition
+    https://db-ip.com/db/download/ip-to-asn-lite
+    file dbip-asn-lite-2026-11.csv.gz
+    sha256 0ea3ba480ed39127fb2ff6bcbea44db14bc978f387efedc28f0411c054c4b1e4
+
+Licence of both: Creative Commons Attribution 4.0 International
+(https://creativecommons.org/licenses/by/4.0/). The data are used here only to
+place validators at the coordinates of their gossip address and to name their
+hosting ASN. The gossip IP addresses themselves are not part of the repository.
+
+Cross-check sources (not redistributed)
+---------------------------------------
+
+A second IP database (called IPDB2 in this repository) and the stakewiz API
+were queried only to cross-check the DB-IP values, and IPDB2 also served an
+internal sensitivity check. No coordinate, city, country, ASN or organisation
+name taken from them is committed, and no per-validator result derived from
+IPDB2 is published; only aggregate counts and stakes (agreements and
+disagreements) appear in docs/data.md, in the meta block of the snapshot files
+and in results/sensitivity_table.md.
+
+Other data
+----------
+
+Stakes, vote accounts, leader schedules and validator-info records are public
+Solana chain data read through the public JSON-RPC API.

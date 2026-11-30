@@ -1,0 +1,16 @@
+[package]
+name = "c1-diff"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "C1a: differential test of geo_core::base_schedule against Agave solana-leader-schedule 4.4.2"
+
+# Separate, non-workspace crate: the Agave dependency tree stays out of the main workspace.
+[workspace]
+
+[dependencies]
+geo-core = { path = "../../crates/geo-core" }
+# Exact pins: the published crates built from Agave tag v4.4.2 (commit 1def29ed).
+solana-leader-schedule = { version = "=4.4.2", features = ["agave-unstable-api"] }
+solana-vote = { version = "=4.4.2", features = ["agave-unstable-api", "dev-context-only-utils"] }
+solana-pubkey = "4"

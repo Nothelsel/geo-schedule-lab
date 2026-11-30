@@ -1,0 +1,333 @@
+wrote csv/c4_table.csv (50 rows)
+C4 pre-registered all buckets within 6 pp (R=1,2,3): False  C4b: {9000: True, 11000: True}
+wrote csv/c4_sensitivity.csv (15 rows)
+wrote csv/rule_eval.csv (243 rows)
+RULE ['ip', '1/10', '3', 3, 'operator', 'GO', 1, 10] top: ['alias:Figment', '0.05958', '21.8', '99.15', '77.35', '4.548']
+RULE ['ip', '1/10', '3', 3, 'hosting', 'GO', 4, 11] top: ['AS7979 Servers.com, Inc.', '0.05057', '13.65', '260.8', '247.1', '19.1']
+RULE ['ip', '1/10', '3', 5, 'operator', 'NO-GO', 0, 0] top: ['alias:Figment', '0.05958', '0.05', '0.95', '0.9', '19']
+RULE ['ip', '1/10', '3', 5, 'hosting', 'NO-GO', 0, 0] top: ['AS395201 Allnodes Inc', '0.08453', '0.5', '8.3', '7.8', '16.6']
+RULE ['ip', '1/10', '3', 7, 'operator', 'NO-GO', 0, 0] top: ['web:temporal.xyz', '0.003625', '0', '0', '0', '0']
+RULE ['ip', '1/10', '3', 7, 'hosting', 'NO-GO', 0, 0] top: ['AS395201 Allnodes Inc', '0.08453', '0', '0.25', '0.25', 'inf']
+RULE ['ip', '1/10', '5', 3, 'operator', 'GO', 2, 13] top: ['alias:Figment', '0.05958', '21.8', '139.5', '117.7', '6.399']
+RULE ['ip', '1/10', '5', 3, 'hosting', 'GO', 6, 12] top: ['AS395201 Allnodes Inc', '0.08453', '57.45', '424.1', '366.7', '7.383']
+RULE ['ip', '1/10', '5', 5, 'operator', 'NO-GO', 0, 0] top: ['alias:Figment', '0.05958', '0.05', '3.8', '3.75', '76']
+RULE ['ip', '1/10', '5', 5, 'hosting', 'weak', 0, 2] top: ['AS7979 Servers.com, Inc.', '0.05057', '0.2', '27.35', '27.15', '136.8']
+RULE ['ip', '1/10', '5', 7, 'operator', 'NO-GO', 0, 0] top: ['web:temporal.xyz', '0.003625', '0', '0', '0', '0']
+RULE ['ip', '1/10', '5', 7, 'hosting', 'NO-GO', 0, 0] top: ['AS395201 Allnodes Inc', '0.08453', '0', '1.2', '1.2', 'inf']
+RULE ['ip', '1/10', '7', 3, 'operator', 'GO', 3, 13] top: ['alias:Figment', '0.05958', '21.8', '157.8', '136', '7.239']
+RULE ['ip', '1/10', '7', 3, 'hosting', 'GO', 8, 12] top: ['AS395201 Allnodes Inc', '0.08453', '57.45', '480.2', '422.8', '8.359']
+RULE ['ip', '1/10', '7', 5, 'operator', 'NO-GO', 0, 0] top: ['alias:Figment', '0.05958', '0.05', '5.85', '5.8', '117']
+RULE ['ip', '1/10', '7', 5, 'hosting', 'weak', 0, 3] top: ['AS7979 Servers.com, Inc.', '0.05057', '0.2', '42.6', '42.4', '213']
+RULE ['ip', '1/10', '7', 7, 'operator', 'NO-GO', 0, 0] top: ['alias:Figment', '0.05958', '0', '0.15', '0.15', 'inf']
+RULE ['ip', '1/10', '7', 7, 'hosting', 'NO-GO', 0, 0] top: ['AS7979 Servers.com, Inc.', '0.05057', '0', '4.5', '4.5', 'inf']
+per-seed read ip
+per-seed read metro
+per-seed read jitter50
+R=1 vs base mismatching candidate series: 0
+wrote csv/main_entities.csv (7938 rows)
+ENTITY operator alias:Figment stake 5.96% ip 1/10
+     R3>=3 21.8->99.2 [94.4,103.9] amp 4.55 [4.11,5.06] extra 77.4 [72.4,82.1]
+     R3>=5 0.1->0.9 [0.5,1.4] amp  [,] extra 0.9 [0.5,1.4]
+     R3>=7 0.0->0.0 [0.0,0.0] amp  [,] extra 0.0 [0.0,0.0]
+     R5>=3 21.8->139.5 [133.8,145.2] amp 6.4 [5.81,7.06] extra 117.7 [112.2,123.0]
+     R5>=5 0.1->3.8 [3.3,4.3] amp  [,] extra 3.8 [3.2,4.2]
+     R5>=7 0.0->0.0 [0.0,0.0] amp  [,] extra 0.0 [0.0,0.0]
+     R7>=3 21.8->157.8 [151.6,164.0] amp 7.24 [6.61,7.98] extra 136.0 [130.6,141.7]
+     R7>=5 0.1->5.8 [4.8,6.9] amp  [,] extra 5.8 [5.0,6.7]
+     R7>=7 0.0->0.1 [-0.0,0.3] amp  [,] extra 0.1 [0.0,0.3]
+ENTITY operator web:kraken.com stake 3.22% ip 1/10
+     R3>=3 3.5->18.6 [16.7,20.4] amp 5.23 [4.34,6.47] extra 15.0 [13.3,16.5]
+     R3>=5 0.0->0.1 [-0.1,0.2] amp  [,] extra 0.1 [0.0,0.1]
+     R3>=7 0.0->0.0 [0.0,0.0] amp  [,] extra 0.0 [0.0,0.0]
+     R5>=3 3.5->32.1 [29.6,34.7] amp 9.06 [7.46,11.5] extra 28.6 [26.2,31.2]
+     R5>=5 0.0->0.2 [0.0,0.4] amp  [,] extra 0.2 [0.1,0.4]
+     R5>=7 0.0->0.0 [0.0,0.0] amp  [,] extra 0.0 [0.0,0.0]
+     R7>=3 3.5->36.4 [33.3,39.5] amp 10.3 [8.25,13.2] extra 32.9 [29.7,35.9]
+     R7>=5 0.0->0.8 [0.4,1.3] amp  [,] extra 0.8 [0.4,1.3]
+     R7>=7 0.0->0.0 [0.0,0.0] amp  [,] extra 0.0 [0.0,0.0]
+ENTITY operator Helius (he1iusun) stake 3.97% ip 1/10
+     R3>=3 6.7->53.5 [50.2,56.8] amp 8.05 [7.15,9.21] extra 46.9 [43.9,49.9]
+     R3>=5 0.1->0.3 [0.1,0.5] amp  [,] extra 0.2 [0.0,0.5]
+     R3>=7 0.0->0.0 [0.0,0.0] amp  [,] extra 0.0 [0.0,0.0]
+     R5>=3 6.7->84.8 [79.6,90.0] amp 12.8 [11.3,14.4] extra 78.1 [73.3,82.9]
+     R5>=5 0.1->1.2 [0.7,1.8] amp  [,] extra 1.2 [0.8,1.7]
+     R5>=7 0.0->0.0 [0.0,0.0] amp  [,] extra 0.0 [0.0,0.0]
+     R7>=3 6.7->97.1 [93.7,100.5] amp 14.6 [12.8,16.7] extra 90.4 [87.1,93.5]
+     R7>=5 0.1->1.5 [0.8,2.2] amp  [,] extra 1.4 [0.8,2.1]
+     R7>=7 0.0->0.0 [0.0,0.0] amp  [,] extra 0.0 [0.0,0.0]
+ENTITY validator Figment (CcaHc2L4) stake 3.76% ip 1/10
+     R3>=3 5.9->71.3 [66.3,76.4] amp 12.1 [10.6,14] extra 65.4 [61.0,69.9]
+     R3>=5 0.0->0.3 [0.1,0.6] amp  [,] extra 0.3 [0.1,0.6]
+     R3>=7 0.0->0.0 [0.0,0.0] amp  [,] extra 0.0 [0.0,0.0]
+     R5>=3 5.9->98.4 [94.0,102.8] amp 16.7 [14.8,19.1] extra 92.5 [88.9,96.5]
+     R5>=5 0.0->2.9 [2.3,3.4] amp  [,] extra 2.9 [2.4,3.3]
+     R5>=7 0.0->0.0 [0.0,0.0] amp  [,] extra 0.0 [0.0,0.0]
+     R7>=3 5.9->111.5 [105.2,117.7] amp 18.9 [16.1,22.5] extra 105.5 [99.4,111.6]
+     R7>=5 0.0->4.7 [3.8,5.6] amp  [,] extra 4.7 [3.9,5.5]
+     R7>=7 0.0->0.1 [-0.0,0.3] amp  [,] extra 0.1 [0.0,0.3]
+ENTITY hosting AS16276 OVH SAS stake 5.94% ip 1/10
+     R3>=3 21.9->157.8 [151.1,164.6] amp 7.21 [6.8,7.68] extra 135.9 [130.5,141.7]
+     R3>=5 0.1->0.9 [0.3,1.5] amp  [,] extra 0.8 [0.3,1.3]
+     R3>=7 0.0->0.0 [0.0,0.0] amp  [,] extra 0.0 [0.0,0.0]
+     R5>=3 21.9->197.4 [190.8,204.0] amp 9.01 [8.48,9.59] extra 175.5 [169.7,181.2]
+     R5>=5 0.1->9.8 [8.1,11.5] amp  [,] extra 9.7 [8.1,11.1]
+     R5>=7 0.0->0.0 [0.0,0.0] amp  [,] extra 0.0 [0.0,0.0]
+     R7>=3 21.9->218.4 [211.2,225.6] amp 9.97 [9.28,10.7] extra 196.5 [190.4,203.1]
+     R7>=5 0.1->14.4 [12.3,16.5] amp  [,] extra 14.3 [12.5,16.1]
+     R7>=7 0.0->0.7 [0.3,1.1] amp  [,] extra 0.7 [0.3,1.1]
+ENTITY hosting AS7979 Servers.com, Inc. stake 5.06% ip 1/10
+     R3>=3 13.7->260.8 [252.5,269.0] amp 19.1 [17,21.6] extra 247.1 [239.6,254.8]
+     R3>=5 0.2->0.6 [0.3,0.9] amp  [,] extra 0.4 [0.1,0.7]
+     R3>=7 0.0->0.1 [-0.1,0.2] amp  [,] extra 0.1 [0.0,0.1]
+     R5>=3 13.7->308.1 [301.1,315.1] amp 22.6 [20.1,25.6] extra 294.5 [288.3,300.9]
+     R5>=5 0.2->27.4 [25.0,29.7] amp  [,] extra 27.2 [25.1,29.2]
+     R5>=7 0.0->0.1 [-0.0,0.2] amp  [,] extra 0.1 [0.0,0.2]
+     R7>=3 13.7->325.8 [316.5,335.0] amp 23.9 [21.2,27.2] extra 312.1 [303.7,320.7]
+     R7>=5 0.2->42.6 [39.3,45.9] amp  [,] extra 42.4 [39.3,45.5]
+     R7>=7 0.0->4.5 [3.5,5.5] amp  [,] extra 4.5 [3.6,5.4]
+ENTITY hosting AS14618 Amazon.com, Inc. stake 2.93% ip 1/10
+     R3>=3 2.6->22.2 [19.9,24.6] amp 8.4 [6.29,12.1] extra 19.6 [17.4,22.0]
+     R3>=5 0.1->0.1 [-0.1,0.4] amp  [,] extra 0.1 [-0.1,0.4]
+     R3>=7 0.0->0.0 [0.0,0.0] amp  [,] extra 0.0 [0.0,0.0]
+     R5>=3 2.6->45.0 [41.7,48.2] amp 17 [12.8,24.6] extra 42.3 [39.0,45.6]
+     R5>=5 0.1->0.5 [0.1,0.8] amp  [,] extra 0.4 [0.1,0.7]
+     R5>=7 0.0->0.0 [0.0,0.0] amp  [,] extra 0.0 [0.0,0.0]
+     R7>=3 2.6->53.3 [49.8,56.8] amp 20.1 [15.4,28.4] extra 50.6 [47.7,53.9]
+     R7>=5 0.1->1.1 [0.7,1.5] amp  [,] extra 1.1 [0.7,1.4]
+     R7>=7 0.0->0.1 [-0.1,0.2] amp  [,] extra 0.1 [0.0,0.1]
+ENTITY family BAM stake 40.04% ip 1/10
+     R3>=3 4153.4->5373.4 [5355.8,5391.0] amp 1.29 [1.29,1.3] extra 1219.9 [1195.1,1246.3]
+     R3>=5 669.6->1160.3 [1149.0,1171.6] amp 1.73 [1.71,1.76] extra 490.7 [478.7,502.2]
+     R3>=7 104.8->244.9 [238.8,251.1] amp 2.34 [2.2,2.47] extra 140.2 [131.5,148.7]
+     R5>=3 4153.4->5014.4 [4994.3,5034.5] amp 1.21 [1.2,1.22] extra 860.9 [830.2,894.1]
+     R5>=5 669.6->1712.0 [1697.1,1726.9] amp 2.56 [2.52,2.59] extra 1042.4 [1028.9,1056.8]
+     R5>=7 104.8->434.2 [426.0,442.5] amp 4.15 [3.98,4.31] extra 329.5 [323.5,335.7]
+     R7>=3 4153.4->4853.1 [4834.4,4871.8] amp 1.17 [1.16,1.18] extra 699.7 [670.4,730.7]
+     R7>=5 669.6->1725.3 [1706.3,1744.4] amp 2.58 [2.54,2.61] extra 1055.8 [1037.9,1072.9]
+     R7>=7 104.8->707.4 [699.1,715.6] amp 6.75 [6.41,7.09] extra 602.6 [592.8,612.1]
+ENTITY family Harmonic stake 33.07% ip 1/10
+     R3>=3 2601.8->3228.2 [3207.2,3249.1] amp 1.24 [1.23,1.25] extra 626.3 [606.9,644.9]
+     R3>=5 285.4->450.4 [441.1,459.7] amp 1.58 [1.54,1.61] extra 164.9 [156.6,173.0]
+     R3>=7 30.4->60.9 [58.1,63.6] amp 2 [1.87,2.14] extra 30.5 [27.5,33.4]
+     R5>=3 2601.8->3274.3 [3249.1,3299.6] amp 1.26 [1.25,1.27] extra 672.5 [645.2,700.9]
+     R5>=5 285.4->591.0 [580.2,601.9] amp 2.07 [2.03,2.12] extra 305.6 [296.3,314.6]
+     R5>=7 30.4->97.8 [93.7,101.8] amp 3.22 [3.05,3.42] extra 67.4 [63.9,70.8]
+     R7>=3 2601.8->3293.4 [3268.6,3318.3] amp 1.27 [1.26,1.27] extra 691.6 [677.3,709.4]
+     R7>=5 285.4->638.9 [627.4,650.4] amp 2.24 [2.19,2.29] extra 353.4 [343.5,363.3]
+     R7>=7 30.4->126.2 [121.6,130.7] amp 4.16 [3.87,4.45] extra 95.8 [91.0,100.5]
+ENTITY family Jito stake 19.66% ip 1/10
+     R3>=3 665.0->1156.2 [1139.6,1172.9] amp 1.74 [1.72,1.76] extra 491.2 [478.3,505.1]
+     R3>=5 27.4->70.8 [66.5,75.0] amp 2.58 [2.34,2.87] extra 43.4 [39.2,47.1]
+     R3>=7 1.0->4.5 [3.5,5.4] amp 4.45 [2.93,7.82] extra 3.5 [2.5,4.4]
+     R5>=3 665.0->1267.8 [1246.8,1288.9] amp 1.91 [1.88,1.94] extra 602.8 [585.3,619.7]
+     R5>=5 27.4->138.1 [132.0,144.1] amp 5.04 [4.59,5.57] extra 110.7 [105.4,115.7]
+     R5>=7 1.0->12.2 [10.7,13.6] amp 12.2 [8.32,20.7] extra 11.2 [9.8,12.5]
+     R7>=3 665.0->1300.8 [1285.4,1316.3] amp 1.96 [1.93,1.98] extra 635.8 [622.1,648.4]
+     R7>=5 27.4->162.9 [157.3,168.5] amp 5.95 [5.41,6.61] extra 135.5 [130.2,140.6]
+     R7>=7 1.0->22.1 [19.6,24.6] amp 22.1 [15.4,36.6] extra 21.1 [19.0,23.3]
+ENTITY hosting AS20326 TeraSwitch Networks Inc. stake 26.41% ip 1/10
+     R3>=3 1464.2->2810.4 [2791.6,2829.3] amp 1.92 [1.9,1.94] extra 1346.2 [1328.0,1364.4]
+     R3>=5 100.5->336.7 [327.4,346.0] amp 3.35 [3.19,3.51] extra 236.2 [228.0,245.6]
+     R3>=7 6.5->35.2 [32.6,37.8] amp 5.46 [4.69,6.54] extra 28.8 [26.1,31.2]
+     R5>=3 1464.2->2979.6 [2954.2,3004.9] amp 2.03 [2.01,2.06] extra 1515.4 [1493.1,1535.4]
+     R5>=5 100.5->644.4 [634.1,654.7] amp 6.41 [6.14,6.7] extra 543.9 [534.9,553.5]
+     R5>=7 6.5->83.6 [79.0,88.2] amp 13 [11.3,15.4] extra 77.1 [73.0,81.2]
+     R7>=3 1464.2->3031.5 [3009.7,3053.3] amp 2.07 [2.04,2.1] extra 1567.3 [1541.7,1592.1]
+     R7>=5 100.5->740.9 [727.5,754.2] amp 7.37 [7.05,7.7] extra 640.4 [628.3,652.9]
+     R7>=7 6.5->189.8 [183.4,196.2] amp 29.4 [25.7,34.8] extra 183.4 [178.0,189.0]
+TOP operator R=3 k>=3 verdict GO (qualifying 1, not dead 10)
+    alias:Figment                                                stake 5.96%  base 21.8 -> 99.2  extra 77.4 amp 4.55
+    Helius (he1iusun)                                            stake 3.97%  base 6.7 -> 53.5  extra 46.9 amp 8.05
+    web:p2p.org                                                  stake 1.95%  base 0.6 -> 28.9  extra 28.3 amp 48.2
+    web:kiln.fi                                                  stake 1.76%  base 0.6 -> 21.1  extra 20.4 amp 35.1
+    binance staking (3N7s9zXM)                                   stake 2.93%  base 2.6 -> 22.2  extra 19.6 amp 8.4
+    Everstake (9QU2QSxh)                                         stake 1.90%  base 0.9 -> 17.9  extra 17.0 amp 19.8
+    web:kraken.com                                               stake 3.22%  base 3.5 -> 18.6  extra 15.0 amp 5.23
+    web:bitwiseinvestments.com                                   stake 3.50%  base 4.7 -> 18.2  extra 13.6 amp 3.88
+TOP operator R=7 k>=3 verdict GO (qualifying 3, not dead 13)
+    alias:Figment                                                stake 5.96%  base 21.8 -> 157.8  extra 136.0 amp 7.24
+    Helius (he1iusun)                                            stake 3.97%  base 6.7 -> 97.1  extra 90.4 amp 14.6
+    binance staking (3N7s9zXM)                                   stake 2.93%  base 2.6 -> 53.3  extra 50.6 amp 20.1
+    web:p2p.org                                                  stake 1.95%  base 0.6 -> 47.3  extra 46.7 amp 78.8
+    Everstake (9QU2QSxh)                                         stake 1.90%  base 0.9 -> 34.5  extra 33.6 amp 38.4
+    web:kraken.com                                               stake 3.22%  base 3.5 -> 36.4  extra 32.9 amp 10.3
+    web:kiln.fi                                                  stake 1.76%  base 0.6 -> 32.8  extra 32.1 amp 54.6
+    Upbit Staking (GHViLgbr)                                     stake 1.40%  base 0.3 -> 25.9  extra 25.6 amp 74.1
+TOP operator R=7 k>=5 verdict NO-GO (qualifying 0, not dead 0)
+    alias:Figment                                                stake 5.96%  base 0.1 -> 5.8  extra 5.8 amp 117
+    web:p2p.org                                                  stake 1.95%  base 0.0 -> 1.6  extra 1.6 amp inf
+    Helius (he1iusun)                                            stake 3.97%  base 0.1 -> 1.5  extra 1.4 amp 30
+    binance staking (3N7s9zXM)                                   stake 2.93%  base 0.1 -> 1.1  extra 1.1 amp 22
+    web:kiln.fi                                                  stake 1.76%  base 0.0 -> 0.9  extra 0.9 amp inf
+    web:kraken.com                                               stake 3.22%  base 0.0 -> 0.8  extra 0.8 amp inf
+    Everstake (9QU2QSxh)                                         stake 1.90%  base 0.0 -> 0.7  extra 0.7 amp inf
+    Upbit Staking (GHViLgbr)                                     stake 1.40%  base 0.0 -> 0.6  extra 0.6 amp inf
+TOP hosting R=3 k>=3 verdict GO (qualifying 4, not dead 11)
+    AS7979 Servers.com, Inc.                                     stake 5.06%  base 13.7 -> 260.8  extra 247.1 amp 19.1
+    AS395201 Allnodes Inc                                        stake 8.45%  base 57.5 -> 285.2  extra 227.8 amp 4.96
+    AS16276 OVH SAS                                              stake 5.94%  base 21.9 -> 157.8  extra 135.9 amp 7.21
+    AS16125 UAB Cherry Servers                                   stake 4.73%  base 10.9 -> 85.8  extra 74.8 amp 7.84
+    AS214159 UAB Cherry Servers                                  stake 2.18%  base 1.1 -> 44.6  extra 43.5 amp 38.8
+    AS213896 UAB Cherry Servers                                  stake 3.21%  base 3.4 -> 33.6  extra 30.2 amp 10
+    AS59642 UAB Cherry Servers                                   stake 2.97%  base 3.0 -> 31.4  extra 28.4 amp 10.5
+    AS14618 Amazon.com, Inc.                                     stake 2.93%  base 2.6 -> 22.2  extra 19.6 amp 8.4
+TOP hosting R=7 k>=3 verdict GO (qualifying 8, not dead 12)
+    AS395201 Allnodes Inc                                        stake 8.45%  base 57.5 -> 480.2  extra 422.8 amp 8.36
+    AS7979 Servers.com, Inc.                                     stake 5.06%  base 13.7 -> 325.8  extra 312.1 amp 23.9
+    AS16276 OVH SAS                                              stake 5.94%  base 21.9 -> 218.4  extra 196.5 amp 9.97
+    AS16125 UAB Cherry Servers                                   stake 4.73%  base 10.9 -> 177.6  extra 166.6 amp 16.2
+    AS214159 UAB Cherry Servers                                  stake 2.18%  base 1.1 -> 67.5  extra 66.3 amp 58.7
+    AS59642 UAB Cherry Servers                                   stake 2.97%  base 3.0 -> 65.9  extra 62.9 amp 22
+    AS213896 UAB Cherry Servers                                  stake 3.21%  base 3.4 -> 61.5  extra 58.1 amp 18.4
+    AS14618 Amazon.com, Inc.                                     stake 2.93%  base 2.6 -> 53.3  extra 50.6 amp 20.1
+TOP hosting R=7 k>=5 verdict weak (qualifying 0, not dead 3)
+    AS7979 Servers.com, Inc.                                     stake 5.06%  base 0.2 -> 42.6  extra 42.4 amp 213
+    AS395201 Allnodes Inc                                        stake 8.45%  base 0.5 -> 35.8  extra 35.3 amp 71.6
+    AS16276 OVH SAS                                              stake 5.94%  base 0.1 -> 14.4  extra 14.3 amp 144
+    AS16125 UAB Cherry Servers                                   stake 4.73%  base 0.0 -> 9.1  extra 9.1 amp inf
+    AS214159 UAB Cherry Servers                                  stake 2.18%  base 0.0 -> 2.9  extra 2.9 amp inf
+    AS59642 UAB Cherry Servers                                   stake 2.97%  base 0.0 -> 1.1  extra 1.1 amp inf
+    AS213896 UAB Cherry Servers                                  stake 3.21%  base 0.0 -> 1.1  extra 1.1 amp inf
+    AS14618 Amazon.com, Inc.                                     stake 2.93%  base 0.1 -> 1.1  extra 1.1 amp 22
+wrote csv/rule_sensitivity.csv (10 rows)
+SENS ['operator', '3', 3, 'FLIPS'] ['GO', 'GO', 'GO', 'GO', 'weak', 'weak', 'GO', 'GO', 'GO']
+SENS ['operator', '7', 3, 'stable'] ['GO', 'GO', 'GO', 'GO', 'GO', 'GO', 'GO', 'GO', 'GO']
+SENS ['operator', '3', 5, 'FLIPS'] ['NO-GO', 'NO-GO', 'NO-GO', 'NO-GO', 'NO-GO', 'NO-GO', 'weak', 'NO-GO', 'NO-GO']
+SENS ['operator', '7', 5, 'FLIPS'] ['GO', 'NO-GO', 'NO-GO', 'weak', 'NO-GO', 'NO-GO', 'GO', 'weak', 'weak']
+SENS ['operator', '7', 7, 'FLIPS'] ['weak', 'NO-GO', 'NO-GO', 'NO-GO', 'NO-GO', 'NO-GO', 'weak', 'NO-GO', 'NO-GO']
+SENS ['hosting', '3', 3, 'FLIPS'] ['GO', 'GO', 'GO', 'GO', 'weak', 'weak', 'GO', 'GO', 'GO']
+SENS ['hosting', '7', 3, 'stable'] ['GO', 'GO', 'GO', 'GO', 'GO', 'GO', 'GO', 'GO', 'GO']
+SENS ['hosting', '3', 5, 'stable'] ['NO-GO', 'NO-GO', 'NO-GO', 'NO-GO', 'NO-GO', 'NO-GO', 'NO-GO', 'NO-GO', 'NO-GO']
+SENS ['hosting', '7', 5, 'FLIPS'] ['GO', 'weak', 'weak', 'GO', 'NO-GO', 'NO-GO', 'GO', 'GO', 'weak']
+SENS ['hosting', '7', 7, 'FLIPS'] ['GO', 'NO-GO', 'NO-GO', 'weak', 'NO-GO', 'NO-GO', 'GO', 'NO-GO', 'NO-GO']
+wrote csv/r3_vs_r7_top.csv (20 rows)
+R3vR7 ['operator', 'alias:Figment', '5.96', '0.09181', '0.1461', '0.05431', '99.15', '157.8', '0.95', '5.85', '0', '0.15']
+R3vR7 ['operator', 'Helius (he1iusun)', '3.97', '0.04954', '0.08991', '0.04037', '53.5', '97.1', '0.3', '1.5', '0', '0']
+R3vR7 ['operator', 'binance staking (3N7s9zXM)', '2.93', '0.0206', '0.04935', '0.02875', '22.25', '53.3', '0.15', '1.1', '0', '0.05']
+R3vR7 ['operator', 'web:p2p.org', '1.95', '0.02681', '0.0438', '0.01699', '28.95', '47.3', '0', '1.6', '0', '0.05']
+R3vR7 ['operator', 'web:kraken.com', '3.22', '0.01718', '0.0337', '0.01653', '18.55', '36.4', '0.05', '0.85', '0', '0']
+R3vR7 ['operator', 'Everstake (9QU2QSxh)', '1.9', '0.01653', '0.03199', '0.01546', '17.85', '34.55', '0', '0.65', '0', '0']
+R3vR7 ['operator', 'Upbit Staking (GHViLgbr)', '1.4', '0.01218', '0.02403', '0.01185', '13.15', '25.95', '0.05', '0.55', '0', '0']
+R3vR7 ['operator', 'web:kiln.fi', '1.76', '0.01949', '0.03032', '0.01083', '21.05', '32.75', '0', '0.95', '0', '0']
+R3vR7 ['operator', 'web:bitwiseinvestments.com', '3.5', '0.0169', '0.02699', '0.01009', '18.25', '29.15', '0.05', '0.3', '0', '0']
+R3vR7 ['operator', 'Jupiter (CatzoSMU)', '2.27', '0.01222', '0.0219', '0.009676', '13.2', '23.65', '0', '0.3', '0', '0']
+AGG operators<10% ip k>=3: R3 368.2 R7 666.7  delta 298.5 [284.9,313.3] = 0.276 pp of windows
+AGG operators<10% ip k>=5: R3 1.6 R7 14.4  delta 12.8 [11.0,14.5] = 0.012 pp of windows
+AGG operators<10% ip k>=7: R3 0.0 R7 0.2  delta 0.2 [0.1,0.5] = 0.000 pp of windows
+AGG operators<10% metro k>=3: R3 182.0 R7 322.9  delta 140.9 [132.2,149.0] = 0.130 pp of windows
+AGG operators<10% metro k>=5: R3 0.7 R7 3.1  delta 2.5 [1.8,3.1] = 0.002 pp of windows
+AGG operators<10% metro k>=7: R3 0.0 R7 0.1  delta 0.1 [0.0,0.1] = 0.000 pp of windows
+AGG operators<10% jitter50 k>=3: R3 602.0 R7 1007.6  delta 405.6 [389.8,421.2] = 0.376 pp of windows
+AGG operators<10% jitter50 k>=5: R3 2.7 R7 57.2  delta 54.5 [50.7,58.6] = 0.050 pp of windows
+AGG operators<10% jitter50 k>=7: R3 0.0 R7 5.3  delta 5.3 [4.4,6.3] = 0.005 pp of windows
+wrote csv/r3_vs_r7_aggregate_operators_lt10.csv (9 rows)
+wrote csv/adv_grid.csv (234 rows)
+ADV AMS Amsterdam 5 R 3 ge3 13.45->112.75 [109.29,116.21] ge5 0.1->0.6 ge7 0->0.05 maxrun 4.7 7
+ADV AMS Amsterdam 5 R 7 ge3 13.45->227.15 [220.78,233.52] ge5 0.1->12.8 ge7 0->0.35 maxrun 6.3 9
+ADV FRA Frankfurt am Main 5 R 3 ge3 13.45->165.05 [158.22,171.88] ge5 0.1->0.5 ge7 0->0 maxrun 4.6 6
+ADV FRA Frankfurt am Main 5 R 7 ge3 13.45->283.3 [276.01,290.59] ge5 0.1->22.85 ge7 0->1.35 maxrun 6.7 8
+ADV IAD Ashburn 5 R 3 ge3 13.45->67.55 [63.848,71.252] ge5 0.1->0.65 ge7 0->0 maxrun 4.35 6
+ADV IAD Ashburn 5 R 7 ge3 13.45->190.4 [185.21,195.59] ge5 0.1->8.5 ge7 0->0.05 maxrun 5.8 7
+ADV LON London 5 R 3 ge3 13.45->247.75 [239.23,256.27] ge5 0.1->1.2 ge7 0->0 maxrun 4.75 6
+ADV LON London 5 R 7 ge3 13.45->387.8 [379.64,395.96] ge5 0.1->34.9 ge7 0->2 maxrun 6.9 7
+ADV SYD Sydney 5 R 3 ge3 13.45->286.15 [277.31,294.99] ge5 0.1->1.65 ge7 0->0 maxrun 5.2 6
+ADV SYD Sydney 5 R 7 ge3 13.45->414.05 [404.31,423.79] ge5 0.1->51.45 ge7 0->5.45 maxrun 7 7
+ADV TYO Tokyo 5 R 3 ge3 13.45->194.75 [188.63,200.87] ge5 0.1->1.2 ge7 0->0 maxrun 4.95 6
+ADV TYO Tokyo 5 R 7 ge3 13.45->347.4 [337.81,356.99] ge5 0.1->23.85 ge7 0->0.85 maxrun 6.7 9
+SYD5 drop9000 R=3 ge3 base 12.8 R 657.4
+SYD5 drop9000 R=3 ge5 base 0.1 R 1.8
+SYD5 drop9000 R=3 ge7 base 0.0 R 0.0
+SYD5 drop9000 R=7 ge3 base 12.8 R 673.0
+SYD5 drop9000 R=7 ge5 base 0.1 R 184.6
+SYD5 drop9000 R=7 ge7 base 0.0 R 42.8
+wrote csv/sybil.csv (72 rows)
+SYBIL ['FRA', '1x10', '3', 'P(3 consecutive windows led by A) in %', 50, '0.632697', '0.625905', '0.639489']
+SYBIL ['FRA', '1x10', '3', 'P(5 consecutive windows led by A) in %', 50, '0.0171303', '0.0157763', '0.0184842']
+SYBIL ['FRA', '1x10', '3', 'P(7 consecutive windows led by A) in %', 50, '0.000166676', '1.921e-05', '0.000314142']
+SYBIL ['FRA', '1x10', '7', 'P(3 consecutive windows led by A) in %', 50, '1.45682', '1.44116', '1.47249']
+SYBIL ['FRA', '1x10', '7', 'P(5 consecutive windows led by A) in %', 50, '0.211249', '0.205882', '0.216615']
+SYBIL ['FRA', '1x10', '7', 'P(7 consecutive windows led by A) in %', 50, '0.0197789', '0.0183267', '0.0212311']
+SYBIL ['FRA', '2x5', '3', 'P(3 consecutive windows led by A) in %', 50, '0.6264', '0.618579', '0.634222']
+SYBIL ['FRA', '2x5', '3', 'P(5 consecutive windows led by A) in %', 50, '0.0153895', '0.0141111', '0.0166678']
+SYBIL ['FRA', '2x5', '3', 'P(7 consecutive windows led by A) in %', 50, '0.000185195', '4.45009e-05', '0.00032589']
+SYBIL ['FRA', '2x5', '7', 'P(3 consecutive windows led by A) in %', 50, '1.45632', '1.43917', '1.47347']
+SYBIL ['FRA', '2x5', '7', 'P(5 consecutive windows led by A) in %', 50, '0.215878', '0.209305', '0.222452']
+SYBIL ['FRA', '2x5', '7', 'P(7 consecutive windows led by A) in %', 50, '0.018927', '0.0173692', '0.0204848']
+SYBIL ['SYD', '1x10', '3', 'P(3 consecutive windows led by A) in %', 50, '1.19834', '1.18722', '1.20946']
+SYBIL ['SYD', '1x10', '3', 'P(5 consecutive windows led by A) in %', 50, '0.0321123', '0.030123', '0.0341016']
+SYBIL ['SYD', '1x10', '3', 'P(7 consecutive windows led by A) in %', 50, '0.000481508', '0.000152666', '0.00081035']
+SYBIL ['SYD', '1x10', '7', 'P(3 consecutive windows led by A) in %', 50, '2.51908', '2.49617', '2.542']
+SYBIL ['SYD', '1x10', '7', 'P(5 consecutive windows led by A) in %', 50, '0.58004', '0.569206', '0.590874']
+SYBIL ['SYD', '1x10', '7', 'P(7 consecutive windows led by A) in %', 50, '0.0822823', '0.0786421', '0.0859226']
+SYBIL ['SYD', '2x5', '3', 'P(3 consecutive windows led by A) in %', 50, '1.19582', '1.18605', '1.20558']
+SYBIL ['SYD', '2x5', '3', 'P(5 consecutive windows led by A) in %', 50, '0.0313715', '0.0293821', '0.033361']
+SYBIL ['SYD', '2x5', '3', 'P(7 consecutive windows led by A) in %', 50, '0.000481508', '0.000198916', '0.000764101']
+SYBIL ['SYD', '2x5', '7', 'P(3 consecutive windows led by A) in %', 50, '2.52227', '2.50331', '2.54122']
+SYBIL ['SYD', '2x5', '7', 'P(5 consecutive windows led by A) in %', 50, '0.578688', '0.570344', '0.587032']
+SYBIL ['SYD', '2x5', '7', 'P(7 consecutive windows led by A) in %', 50, '0.0818564', '0.0794207', '0.0842921']
+wrote csv/prototype_compare.csv (37 rows)
+CMP ['AS16276 (DB-IP org: OVH SAS) (5.94%)', 'runs>=3 random', 24, '21.9', '-8.75', 'no', '']
+CMP ['AS16276 (DB-IP org: OVH SAS) (5.94%)', 'runs>=3 R=3', 326, '157.8', '-51.6', 'YES', '']
+CMP ['AS7979 (DB-IP org: Servers.com, Inc.) (5.06%)', 'runs>=3 random', 15, '13.65', '-9', 'no', '']
+CMP ['AS7979 (DB-IP org: Servers.com, Inc.) (5.06%)', 'runs>=3 R=3', 210, '260.8', '24.2', 'no', '']
+CMP ['Amazon AS14618 only (2.93%; prototype 4.6% = AS14618+AS16509)', 'runs>=3 random', 9, '2.65', '-70.6', 'YES', 'ASNs not merged here']
+CMP ['Amazon AS14618 only (2.93%; prototype 4.6% = AS14618+AS16509)', 'runs>=3 R=3', 178, '22.25', '-87.5', 'YES', 'ASNs not merged here']
+CMP ['Kraken web:kraken.com (3.22%)', 'extra runs>=3 R=3', 39, '15', '-61.5', 'YES', '']
+CMP ['Kraken web:kraken.com (3.22%)', 'extra runs>=3 R=7', 66, '32.85', '-50.2', 'YES', '']
+CMP ['Sydney 5% adversary (no drop)', 'runs>=3 random', 12.6, '13.45', '6.75', 'no', '']
+CMP ['Sydney 5% adversary (no drop)', 'runs>=3 R=3', 735, '286.1', '-61.1', 'YES', '']
+CMP ['Sydney 5% adversary (no drop)', 'runs>=3 R=7', 757, '414.1', '-45.3', 'YES', '']
+CMP ['Sydney 5% adversary (no drop)', 'runs>=5 R=3', 2.8, '1.65', '-41.1', 'YES', '']
+CMP ['Sydney 5% adversary (no drop)', 'runs>=5 R=7', 236, '51.45', '-78.2', 'YES', '']
+CMP ['Sydney 5% adversary (no drop)', 'runs>=7 R=7', 57, '5.45', '-90.4', 'YES', '']
+CMP ['Frankfurt 5% adversary (no drop)', 'runs>=3 random', 12.6, '13.45', '6.75', 'no', '']
+CMP ['Frankfurt 5% adversary (no drop)', 'runs>=3 R=3', 386, '165.1', '-57.2', 'YES', '']
+CMP ['Frankfurt 5% adversary (no drop)', 'runs>=3 R=7', 542, '283.3', '-47.7', 'YES', '']
+CMP ['Frankfurt 5% adversary (no drop)', 'runs>=5 R=3', 1.6, '0.5', '-68.8', 'YES', '']
+CMP ['Frankfurt 5% adversary (no drop)', 'runs>=5 R=7', 95, '22.85', '-75.9', 'YES', '']
+CMP ['Frankfurt 5% adversary (no drop)', 'runs>=7 R=7', 14, '1.35', '-90.4', 'YES', '']
+CMP ['Ashburn 5% adversary (no drop)', 'runs>=3 random', 12.6, '13.45', '6.75', 'no', '']
+CMP ['Ashburn 5% adversary (no drop)', 'runs>=3 R=3', 78, '67.55', '-13.4', 'no', '']
+CMP ['Ashburn 5% adversary (no drop)', 'runs>=3 R=7', 207, '190.4', '-8.02', 'no', '']
+CMP ['Ashburn 5% adversary (no drop)', 'runs>=5 R=7', 5.9, '8.5', '44.1', 'YES', '']
+CMP ['Sydney 5% adversary, validators within 9000 km dropped (post hoc)', 'runs>=3 R=3', 735, '657.4', '-10.6', 'no', '']
+CMP ['Sydney 5% adversary, validators within 9000 km dropped (post hoc)', 'runs>=3 R=7', 757, '673', '-11.1', 'no', '']
+CMP ['Sydney 5% adversary, validators within 9000 km dropped (post hoc)', 'runs>=5 R=7', 236, '184.6', '-21.8', 'no', '']
+CMP ['Sydney 5% adversary, validators within 9000 km dropped (post hoc)', 'runs>=7 R=7', 57, '42.75', '-25', 'no', '']
+CMP ['family BAM', 'runs>=5 random', 647, '669.6', '3.49', 'no', '']
+CMP ['family BAM', 'runs>=5 R=3', 1361, '1160', '-14.7', 'no', '']
+CMP ['family BAM', 'runs>=5 R=7', 2085, '1725', '-17.2', 'no', '']
+CMP ['family Harmonic', 'runs>=5 random', 289, '285.4', '-1.23', 'no', '']
+CMP ['family Harmonic', 'runs>=5 R=3', 600, '450.4', '-24.9', 'no', '']
+CMP ['family Harmonic', 'runs>=5 R=7', 973, '638.9', '-34.3', 'YES', '']
+CMP ['family Jito', 'runs>=5 random', 24, '27.4', '14.2', 'no', '']
+CMP ['family Jito', 'runs>=5 R=3', 79, '70.75', '-10.4', 'no', '']
+CMP ['family Jito', 'runs>=5 R=7', 207, '162.9', '-21.3', 'no', '']
+MODE operator alias:Figment ip 1/20 R3>=3 21.8 -> 507.9 ; R7>=3 -> 574.5
+MODE operator alias:Figment ip 1/10 R3>=3 21.8 -> 99.2 ; R7>=3 -> 157.8
+MODE operator alias:Figment ip 3/20 R3>=3 21.8 -> 111.5 ; R7>=3 -> 150.8
+MODE operator alias:Figment metro 1/20 R3>=3 21.8 -> 73.5 ; R7>=3 -> 111.2
+MODE operator alias:Figment metro 1/10 R3>=3 21.8 -> 60.0 ; R7>=3 -> 89.4
+MODE operator alias:Figment metro 3/20 R3>=3 21.8 -> 65.0 ; R7>=3 -> 96.6
+MODE operator alias:Figment jitter50 1/20 R3>=3 21.8 -> 575.6 ; R7>=3 -> 688.9
+MODE operator alias:Figment jitter50 1/10 R3>=3 21.8 -> 259.9 ; R7>=3 -> 350.1
+MODE operator alias:Figment jitter50 3/20 R3>=3 21.8 -> 157.6 ; R7>=3 -> 234.7
+MODE hosting AS16276 ip 1/20 R3>=3 21.9 -> 968.1 ; R7>=3 -> 824.9
+MODE hosting AS16276 ip 1/10 R3>=3 21.9 -> 157.8 ; R7>=3 -> 218.4
+MODE hosting AS16276 ip 3/20 R3>=3 21.9 -> 166.3 ; R7>=3 -> 223.6
+MODE hosting AS16276 metro 1/20 R3>=3 21.9 -> 58.8 ; R7>=3 -> 75.8
+MODE hosting AS16276 metro 1/10 R3>=3 21.9 -> 45.6 ; R7>=3 -> 61.4
+MODE hosting AS16276 metro 3/20 R3>=3 21.9 -> 45.3 ; R7>=3 -> 64.2
+MODE hosting AS16276 jitter50 1/20 R3>=3 21.9 -> 542.0 ; R7>=3 -> 580.6
+MODE hosting AS16276 jitter50 1/10 R3>=3 21.9 -> 328.4 ; R7>=3 -> 395.7
+MODE hosting AS16276 jitter50 3/20 R3>=3 21.9 -> 194.0 ; R7>=3 -> 260.0
+MODE operator web:kraken.com ip 1/20 R3>=3 3.5 -> 177.2 ; R7>=3 -> 251.6
+MODE operator web:kraken.com ip 1/10 R3>=3 3.5 -> 18.6 ; R7>=3 -> 36.4
+MODE operator web:kraken.com ip 3/20 R3>=3 3.5 -> 19.9 ; R7>=3 -> 33.5
+MODE operator web:kraken.com metro 1/20 R3>=3 3.5 -> 160.1 ; R7>=3 -> 236.7
+MODE operator web:kraken.com metro 1/10 R3>=3 3.5 -> 15.6 ; R7>=3 -> 29.6
+MODE operator web:kraken.com metro 3/20 R3>=3 3.5 -> 18.9 ; R7>=3 -> 34.9
+MODE operator web:kraken.com jitter50 1/20 R3>=3 3.5 -> 155.7 ; R7>=3 -> 228.2
+MODE operator web:kraken.com jitter50 1/10 R3>=3 3.5 -> 17.8 ; R7>=3 -> 35.5
+MODE operator web:kraken.com jitter50 3/20 R3>=3 3.5 -> 20.4 ; R7>=3 -> 34.8
+analysis done

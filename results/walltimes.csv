@@ -1,0 +1,17 @@
+step,wall_ms
+c4,2207
+c4b_9000,2291
+c4b_11000,2260
+c4s_s3_f1_10,1600
+c4s_s5_f1_20,1989
+c4s_s5_f3_20,2439
+c4s_s8_f1_10,1534
+c4s_s10_f1_10,1872
+main_ip,1442
+main_metro,1100
+main_jitter50,1127
+syd5_drop9000,164
+sybil_FRA_1x10,1369
+sybil_FRA_2x5,1162
+sybil_SYD_1x10,1251
+sybil_SYD_2x5,1213

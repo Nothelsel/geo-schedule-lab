@@ -1,0 +1,11 @@
+grouping,R,k,flip,ip/1/20,ip/1/10,ip/3/20,metro/1/20,metro/1/10,metro/3/20,jitter50/1/20,jitter50/1/10,jitter50/3/20
+operator,3,3,FLIPS,ip/1/20=GO,ip/1/10=GO,ip/3/20=GO,metro/1/20=GO,metro/1/10=weak,metro/3/20=weak,jitter50/1/20=GO,jitter50/1/10=GO,jitter50/3/20=GO
+operator,7,3,stable,ip/1/20=GO,ip/1/10=GO,ip/3/20=GO,metro/1/20=GO,metro/1/10=GO,metro/3/20=GO,jitter50/1/20=GO,jitter50/1/10=GO,jitter50/3/20=GO
+operator,3,5,FLIPS,ip/1/20=NO-GO,ip/1/10=NO-GO,ip/3/20=NO-GO,metro/1/20=NO-GO,metro/1/10=NO-GO,metro/3/20=NO-GO,jitter50/1/20=weak,jitter50/1/10=NO-GO,jitter50/3/20=NO-GO
+operator,7,5,FLIPS,ip/1/20=GO,ip/1/10=NO-GO,ip/3/20=NO-GO,metro/1/20=weak,metro/1/10=NO-GO,metro/3/20=NO-GO,jitter50/1/20=GO,jitter50/1/10=weak,jitter50/3/20=weak
+operator,7,7,FLIPS,ip/1/20=weak,ip/1/10=NO-GO,ip/3/20=NO-GO,metro/1/20=NO-GO,metro/1/10=NO-GO,metro/3/20=NO-GO,jitter50/1/20=weak,jitter50/1/10=NO-GO,jitter50/3/20=NO-GO
+hosting,3,3,FLIPS,ip/1/20=GO,ip/1/10=GO,ip/3/20=GO,metro/1/20=GO,metro/1/10=weak,metro/3/20=weak,jitter50/1/20=GO,jitter50/1/10=GO,jitter50/3/20=GO
+hosting,7,3,stable,ip/1/20=GO,ip/1/10=GO,ip/3/20=GO,metro/1/20=GO,metro/1/10=GO,metro/3/20=GO,jitter50/1/20=GO,jitter50/1/10=GO,jitter50/3/20=GO
+hosting,3,5,stable,ip/1/20=NO-GO,ip/1/10=NO-GO,ip/3/20=NO-GO,metro/1/20=NO-GO,metro/1/10=NO-GO,metro/3/20=NO-GO,jitter50/1/20=NO-GO,jitter50/1/10=NO-GO,jitter50/3/20=NO-GO
+hosting,7,5,FLIPS,ip/1/20=GO,ip/1/10=weak,ip/3/20=weak,metro/1/20=GO,metro/1/10=NO-GO,metro/3/20=NO-GO,jitter50/1/20=GO,jitter50/1/10=GO,jitter50/3/20=weak
+hosting,7,7,FLIPS,ip/1/20=GO,ip/1/10=NO-GO,ip/3/20=NO-GO,metro/1/20=weak,metro/1/10=NO-GO,metro/3/20=NO-GO,jitter50/1/20=GO,jitter50/1/10=NO-GO,jitter50/3/20=NO-GO

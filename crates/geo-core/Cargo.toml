@@ -1,0 +1,19 @@
+[package]
+name = "geo-core"
+description = "SIMD-0675 geo-aware leader schedule: reorder PRNG and bin algorithm"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+sha2 = "0.10"
+
+[dev-dependencies]
+rand = "0.7"
+rand_chacha = "0.2"
+
+[[bench]]
+name = "reorder"
+harness = false

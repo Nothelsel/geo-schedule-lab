@@ -1,0 +1,73 @@
+city,variant,R,metric,n_seeds,mean,ci95_lo,ci95_hi
+FRA,1x10,3,P(3 consecutive windows led by A) in %,50,0.632697,0.625905,0.639489
+FRA,1x10,3,P(5 consecutive windows led by A) in %,50,0.0171303,0.0157763,0.0184842
+FRA,1x10,3,P(7 consecutive windows led by A) in %,50,0.000166676,1.921e-05,0.000314142
+FRA,1x10,3,runs_ge3 per epoch (operator grouping),50,622.18,,
+FRA,1x10,3,runs_ge5 per epoch (operator grouping),50,14,,
+FRA,1x10,3,runs_ge7 per epoch (operator grouping),50,0.12,,
+FRA,1x10,3,runs_ge3 per epoch (validator grouping),50,622.18,,
+FRA,1x10,3,runs_ge5 per epoch (validator grouping),50,14,,
+FRA,1x10,3,runs_ge7 per epoch (validator grouping),50,0.12,,
+FRA,1x10,7,P(3 consecutive windows led by A) in %,50,1.45682,1.44116,1.47249
+FRA,1x10,7,P(5 consecutive windows led by A) in %,50,0.211249,0.205882,0.216615
+FRA,1x10,7,P(7 consecutive windows led by A) in %,50,0.0197789,0.0183267,0.0212311
+FRA,1x10,7,runs_ge3 per epoch (operator grouping),50,967.22,,
+FRA,1x10,7,runs_ge5 per epoch (operator grouping),50,150.26,,
+FRA,1x10,7,runs_ge7 per epoch (operator grouping),50,19.74,,
+FRA,1x10,7,runs_ge3 per epoch (validator grouping),50,967.22,,
+FRA,1x10,7,runs_ge5 per epoch (validator grouping),50,150.26,,
+FRA,1x10,7,runs_ge7 per epoch (validator grouping),50,19.74,,
+FRA,2x5,3,P(3 consecutive windows led by A) in %,50,0.6264,0.618579,0.634222
+FRA,2x5,3,P(5 consecutive windows led by A) in %,50,0.0153895,0.0141111,0.0166678
+FRA,2x5,3,P(7 consecutive windows led by A) in %,50,0.000185195,4.45009e-05,0.00032589
+FRA,2x5,3,runs_ge3 per epoch (operator grouping),50,618.86,,
+FRA,2x5,3,runs_ge5 per epoch (operator grouping),50,12.64,,
+FRA,2x5,3,runs_ge7 per epoch (operator grouping),50,0.16,,
+FRA,2x5,3,runs_ge3 per epoch (validator grouping),50,618.86,,
+FRA,2x5,3,runs_ge5 per epoch (validator grouping),50,12.64,,
+FRA,2x5,3,runs_ge7 per epoch (validator grouping),50,0.16,,
+FRA,2x5,7,P(3 consecutive windows led by A) in %,50,1.45632,1.43917,1.47347
+FRA,2x5,7,P(5 consecutive windows led by A) in %,50,0.215878,0.209305,0.222452
+FRA,2x5,7,P(7 consecutive windows led by A) in %,50,0.018927,0.0173692,0.0204848
+FRA,2x5,7,runs_ge3 per epoch (operator grouping),50,958.82,,
+FRA,2x5,7,runs_ge5 per epoch (operator grouping),50,154.34,,
+FRA,2x5,7,runs_ge7 per epoch (operator grouping),50,19.18,,
+FRA,2x5,7,runs_ge3 per epoch (validator grouping),50,958.82,,
+FRA,2x5,7,runs_ge5 per epoch (validator grouping),50,154.34,,
+FRA,2x5,7,runs_ge7 per epoch (validator grouping),50,19.18,,
+SYD,1x10,3,P(3 consecutive windows led by A) in %,50,1.19834,1.18722,1.20946
+SYD,1x10,3,P(5 consecutive windows led by A) in %,50,0.0321123,0.030123,0.0341016
+SYD,1x10,3,P(7 consecutive windows led by A) in %,50,0.000481508,0.000152666,0.00081035
+SYD,1x10,3,runs_ge3 per epoch (operator grouping),50,1205.04,,
+SYD,1x10,3,runs_ge5 per epoch (operator grouping),50,24.18,,
+SYD,1x10,3,runs_ge7 per epoch (operator grouping),50,0.28,,
+SYD,1x10,3,runs_ge3 per epoch (validator grouping),50,1205.04,,
+SYD,1x10,3,runs_ge5 per epoch (validator grouping),50,24.18,,
+SYD,1x10,3,runs_ge7 per epoch (validator grouping),50,0.28,,
+SYD,1x10,7,P(3 consecutive windows led by A) in %,50,2.51908,2.49617,2.542
+SYD,1x10,7,P(5 consecutive windows led by A) in %,50,0.58004,0.569206,0.590874
+SYD,1x10,7,P(7 consecutive windows led by A) in %,50,0.0822823,0.0786421,0.0859226
+SYD,1x10,7,runs_ge3 per epoch (operator grouping),50,1386.38,,
+SYD,1x10,7,runs_ge5 per epoch (operator grouping),50,358.78,,
+SYD,1x10,7,runs_ge7 per epoch (operator grouping),50,85.32,,
+SYD,1x10,7,runs_ge3 per epoch (validator grouping),50,1386.38,,
+SYD,1x10,7,runs_ge5 per epoch (validator grouping),50,358.78,,
+SYD,1x10,7,runs_ge7 per epoch (validator grouping),50,85.32,,
+SYD,2x5,3,P(3 consecutive windows led by A) in %,50,1.19582,1.18605,1.20558
+SYD,2x5,3,P(5 consecutive windows led by A) in %,50,0.0313715,0.0293821,0.033361
+SYD,2x5,3,P(7 consecutive windows led by A) in %,50,0.000481508,0.000198916,0.000764101
+SYD,2x5,3,runs_ge3 per epoch (operator grouping),50,1203.86,,
+SYD,2x5,3,runs_ge5 per epoch (operator grouping),50,23.5,,
+SYD,2x5,3,runs_ge7 per epoch (operator grouping),50,0.3,,
+SYD,2x5,3,runs_ge3 per epoch (validator grouping),50,1203.86,,
+SYD,2x5,3,runs_ge5 per epoch (validator grouping),50,23.5,,
+SYD,2x5,3,runs_ge7 per epoch (validator grouping),50,0.3,,
+SYD,2x5,7,P(3 consecutive windows led by A) in %,50,2.52227,2.50331,2.54122
+SYD,2x5,7,P(5 consecutive windows led by A) in %,50,0.578688,0.570344,0.587032
+SYD,2x5,7,P(7 consecutive windows led by A) in %,50,0.0818564,0.0794207,0.0842921
+SYD,2x5,7,runs_ge3 per epoch (operator grouping),50,1391.02,,
+SYD,2x5,7,runs_ge5 per epoch (operator grouping),50,357.24,,
+SYD,2x5,7,runs_ge7 per epoch (operator grouping),50,85.22,,
+SYD,2x5,7,runs_ge3 per epoch (validator grouping),50,1391.02,,
+SYD,2x5,7,runs_ge5 per epoch (validator grouping),50,357.24,,
+SYD,2x5,7,runs_ge7 per epoch (validator grouping),50,85.22,,

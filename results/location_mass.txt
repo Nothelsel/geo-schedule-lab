@@ -1,0 +1,3 @@
+ip       distinct points 139 ; top points stake%: 12.4, 9.7, 6.8, 5.1 ; validators there: 35, 42, 42, 26
+metro    distinct points  65 ; top points stake%: 35.0, 19.2, 5.9, 4.8 ; validators there: 162, 119, 22, 17
+jitter50 distinct points 654 ; top points stake%: 4.0, 3.8, 2.9, 2.4 ; validators there: 1, 1, 1, 1

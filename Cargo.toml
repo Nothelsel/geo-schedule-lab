@@ -1,0 +1,15 @@
+[workspace]
+resolver = "2"
+members = ["crates/geo-core", "crates/geosched"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.83"
+license = "Apache-2.0"
+publish = false
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+panic = "abort"

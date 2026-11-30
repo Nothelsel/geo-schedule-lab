@@ -1,0 +1,26 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    container: rust:1.83-bookworm
+    steps:
+      - uses: actions/checkout@v4
+      - name: toolchain components
+        run: rustup component add rustfmt clippy
+      - name: format
+        run: cargo fmt --all -- --check
+      - name: clippy
+        run: cargo clippy --all-targets --locked -- -D warnings
+      - name: test (debug)
+        run: cargo test --all --locked
+      - name: test (release, overflow behaviour differs)
+        run: cargo test --all --release --locked
+      - name: rustdoc
+        run: cargo doc --no-deps --locked
+        env:
+          RUSTDOCFLAGS: -D warnings

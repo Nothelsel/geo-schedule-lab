@@ -1,0 +1,244 @@
+mode,floor,R,k,grouping,verdict,n_qualifying_GO,n_not_dead,top_entity_by_extra,top_stake,top_base_mean,top_R_mean,top_extra,top_amp
+ip,1/20,3,3,operator,GO,3,14,alias:Figment,0.05958,21.8,507.9,486.1,23.3
+ip,1/20,3,3,hosting,GO,7,13,AS16276 OVH SAS,0.05939,21.9,968.1,946.2,44.21
+ip,1/20,3,3,validator,GO,3,14,Figment (CcaHc2L4),0.03762,5.9,471.9,466,79.98
+ip,1/20,3,5,operator,NO-GO,0,0,alias:Figment,0.05958,0.05,4.85,4.8,97
+ip,1/20,3,5,hosting,NO-GO,0,0,AS395201 Allnodes Inc,0.08453,0.5,5.65,5.15,11.3
+ip,1/20,3,5,validator,NO-GO,0,0,Figment (CcaHc2L4),0.03762,0,0.7,0.7,inf
+ip,1/20,3,7,operator,NO-GO,0,0,web:temporal.xyz,0.003625,0,0,0,0
+ip,1/20,3,7,hosting,NO-GO,0,0,SuperteamDE x Staking Facilities | Public Goods Validator (Ehdn9Ldj),0.0005307,0,0,0,0
+ip,1/20,3,7,validator,NO-GO,0,0,P2P.org Turbo (xBLpiTwu),0.001284,0,0,0,0
+ip,1/20,5,3,operator,GO,6,18,alias:Figment,0.05958,21.8,547,525.2,25.09
+ip,1/20,5,3,hosting,GO,11,16,AS16276 OVH SAS,0.05939,21.9,861.9,840,39.36
+ip,1/20,5,3,validator,GO,5,18,Figment (CcaHc2L4),0.03762,5.9,503,497.1,85.25
+ip,1/20,5,5,operator,GO,1,2,alias:Figment,0.05958,0.05,103.9,103.9,2078
+ip,1/20,5,5,hosting,GO,2,5,AS16276 OVH SAS,0.05939,0.1,332.6,332.5,3326
+ip,1/20,5,5,validator,GO,1,2,Figment (CcaHc2L4),0.03762,0,98.85,98.85,inf
+ip,1/20,5,7,operator,NO-GO,0,0,alias:Figment,0.05958,0,0.75,0.75,inf
+ip,1/20,5,7,hosting,NO-GO,0,0,AS16276 OVH SAS,0.05939,0,1.3,1.3,inf
+ip,1/20,5,7,validator,NO-GO,0,0,Helius (he1iusun),0.03968,0,0.1,0.1,inf
+ip,1/20,7,3,operator,GO,6,19,alias:Figment,0.05958,21.8,574.5,552.7,26.35
+ip,1/20,7,3,hosting,GO,11,16,AS16276 OVH SAS,0.05939,21.9,824.9,803,37.66
+ip,1/20,7,3,validator,GO,6,21,Figment (CcaHc2L4),0.03762,5.9,528,522.1,89.48
+ip,1/20,7,5,operator,GO,1,3,alias:Figment,0.05958,0.05,135.7,135.6,2713
+ip,1/20,7,5,hosting,GO,3,6,AS16276 OVH SAS,0.05939,0.1,356.3,356.2,3563
+ip,1/20,7,5,validator,GO,1,3,Figment (CcaHc2L4),0.03762,0,131.4,131.4,inf
+ip,1/20,7,7,operator,weak,0,1,alias:Figment,0.05958,0,26.75,26.75,inf
+ip,1/20,7,7,hosting,GO,1,2,AS16276 OVH SAS,0.05939,0,142.3,142.3,inf
+ip,1/20,7,7,validator,weak,0,1,Figment (CcaHc2L4),0.03762,0,25.45,25.45,inf
+ip,1/10,3,3,operator,GO,1,10,alias:Figment,0.05958,21.8,99.15,77.35,4.548
+ip,1/10,3,3,hosting,GO,4,11,"AS7979 Servers.com, Inc.",0.05057,13.65,260.8,247.1,19.1
+ip,1/10,3,3,validator,GO,1,8,Figment (CcaHc2L4),0.03762,5.9,71.35,65.45,12.09
+ip,1/10,3,5,operator,NO-GO,0,0,alias:Figment,0.05958,0.05,0.95,0.9,19
+ip,1/10,3,5,hosting,NO-GO,0,0,AS395201 Allnodes Inc,0.08453,0.5,8.3,7.8,16.6
+ip,1/10,3,5,validator,NO-GO,0,0,Figment (CcaHc2L4),0.03762,0,0.35,0.35,inf
+ip,1/10,3,7,operator,NO-GO,0,0,web:temporal.xyz,0.003625,0,0,0,0
+ip,1/10,3,7,hosting,NO-GO,0,0,AS395201 Allnodes Inc,0.08453,0,0.25,0.25,inf
+ip,1/10,3,7,validator,NO-GO,0,0,P2P.org Turbo (xBLpiTwu),0.001284,0,0,0,0
+ip,1/10,5,3,operator,GO,2,13,alias:Figment,0.05958,21.8,139.5,117.7,6.399
+ip,1/10,5,3,hosting,GO,6,12,AS395201 Allnodes Inc,0.08453,57.45,424.1,366.7,7.383
+ip,1/10,5,3,validator,GO,2,13,Figment (CcaHc2L4),0.03762,5.9,98.4,92.5,16.68
+ip,1/10,5,5,operator,NO-GO,0,0,alias:Figment,0.05958,0.05,3.8,3.75,76
+ip,1/10,5,5,hosting,weak,0,2,"AS7979 Servers.com, Inc.",0.05057,0.2,27.35,27.15,136.8
+ip,1/10,5,5,validator,NO-GO,0,0,Figment (CcaHc2L4),0.03762,0,2.85,2.85,inf
+ip,1/10,5,7,operator,NO-GO,0,0,web:temporal.xyz,0.003625,0,0,0,0
+ip,1/10,5,7,hosting,NO-GO,0,0,AS395201 Allnodes Inc,0.08453,0,1.2,1.2,inf
+ip,1/10,5,7,validator,NO-GO,0,0,P2P.org Turbo (xBLpiTwu),0.001284,0,0,0,0
+ip,1/10,7,3,operator,GO,3,13,alias:Figment,0.05958,21.8,157.8,136,7.239
+ip,1/10,7,3,hosting,GO,8,12,AS395201 Allnodes Inc,0.08453,57.45,480.2,422.8,8.359
+ip,1/10,7,3,validator,GO,3,13,Figment (CcaHc2L4),0.03762,5.9,111.5,105.5,18.89
+ip,1/10,7,5,operator,NO-GO,0,0,alias:Figment,0.05958,0.05,5.85,5.8,117
+ip,1/10,7,5,hosting,weak,0,3,"AS7979 Servers.com, Inc.",0.05057,0.2,42.6,42.4,213
+ip,1/10,7,5,validator,NO-GO,0,0,Figment (CcaHc2L4),0.03762,0,4.7,4.7,inf
+ip,1/10,7,7,operator,NO-GO,0,0,alias:Figment,0.05958,0,0.15,0.15,inf
+ip,1/10,7,7,hosting,NO-GO,0,0,"AS7979 Servers.com, Inc.",0.05057,0,4.5,4.5,inf
+ip,1/10,7,7,validator,NO-GO,0,0,Figment (CcaHc2L4),0.03762,0,0.15,0.15,inf
+ip,3/20,3,3,operator,GO,1,7,alias:Figment,0.05958,21.8,111.5,89.65,5.112
+ip,3/20,3,3,hosting,GO,2,9,"AS7979 Servers.com, Inc.",0.05057,13.65,182.3,168.7,13.36
+ip,3/20,3,3,validator,GO,1,6,Figment (CcaHc2L4),0.03762,5.9,78.4,72.5,13.29
+ip,3/20,3,5,operator,NO-GO,0,0,alias:Figment,0.05958,0.05,0.95,0.9,19
+ip,3/20,3,5,hosting,NO-GO,0,0,AS395201 Allnodes Inc,0.08453,0.5,1.5,1,3
+ip,3/20,3,5,validator,NO-GO,0,0,Figment (CcaHc2L4),0.03762,0,0.2,0.2,inf
+ip,3/20,3,7,operator,NO-GO,0,0,web:temporal.xyz,0.003625,0,0,0,0
+ip,3/20,3,7,hosting,NO-GO,0,0,SuperteamDE x Staking Facilities | Public Goods Validator (Ehdn9Ldj),0.0005307,0,0,0,0
+ip,3/20,3,7,validator,NO-GO,0,0,P2P.org Turbo (xBLpiTwu),0.001284,0,0,0,0
+ip,3/20,5,3,operator,GO,2,9,alias:Figment,0.05958,21.8,146.3,124.5,6.711
+ip,3/20,5,3,hosting,GO,5,10,"AS7979 Servers.com, Inc.",0.05057,13.65,240.1,226.4,17.59
+ip,3/20,5,3,validator,GO,2,9,Figment (CcaHc2L4),0.03762,5.9,110.8,104.9,18.79
+ip,3/20,5,5,operator,NO-GO,0,0,alias:Figment,0.05958,0.05,4.35,4.3,87
+ip,3/20,5,5,hosting,weak,0,2,"AS7979 Servers.com, Inc.",0.05057,0.2,16.25,16.05,81.25
+ip,3/20,5,5,validator,NO-GO,0,0,Figment (CcaHc2L4),0.03762,0,3.3,3.3,inf
+ip,3/20,5,7,operator,NO-GO,0,0,web:temporal.xyz,0.003625,0,0,0,0
+ip,3/20,5,7,hosting,NO-GO,0,0,"AS7979 Servers.com, Inc.",0.05057,0,0.05,0.05,inf
+ip,3/20,5,7,validator,NO-GO,0,0,P2P.org Turbo (xBLpiTwu),0.001284,0,0,0,0
+ip,3/20,7,3,operator,GO,3,9,alias:Figment,0.05958,21.8,150.8,129,6.92
+ip,3/20,7,3,hosting,GO,6,11,"AS7979 Servers.com, Inc.",0.05057,13.65,268.7,255,19.68
+ip,3/20,7,3,validator,GO,3,10,Figment (CcaHc2L4),0.03762,5.9,114.5,108.6,19.42
+ip,3/20,7,5,operator,NO-GO,0,0,alias:Figment,0.05958,0.05,5.7,5.65,114
+ip,3/20,7,5,hosting,weak,0,3,"AS7979 Servers.com, Inc.",0.05057,0.2,26.15,25.95,130.7
+ip,3/20,7,5,validator,NO-GO,0,0,Figment (CcaHc2L4),0.03762,0,5.1,5.1,inf
+ip,3/20,7,7,operator,NO-GO,0,0,alias:Figment,0.05958,0,0.15,0.15,inf
+ip,3/20,7,7,hosting,NO-GO,0,0,"AS7979 Servers.com, Inc.",0.05057,0,1.85,1.85,inf
+ip,3/20,7,7,validator,NO-GO,0,0,Figment (CcaHc2L4),0.03762,0,0.1,0.1,inf
+metro,1/20,3,3,operator,GO,2,9,web:kraken.com,0.03221,3.55,160.1,156.5,45.1
+metro,1/20,3,3,hosting,GO,4,11,AS16125 UAB Cherry Servers,0.04735,10.95,587.7,576.8,53.67
+metro,1/20,3,3,validator,GO,1,9,Kraken 2 (51JBzSTU),0.02343,1.45,151.8,150.4,104.7
+metro,1/20,3,5,operator,NO-GO,0,0,web:kraken.com,0.03221,0,0.45,0.45,inf
+metro,1/20,3,5,hosting,NO-GO,0,0,AS395201 Allnodes Inc,0.08453,0.5,3.15,2.65,6.3
+metro,1/20,3,5,validator,NO-GO,0,0,P2P.org (FKsC411d),0.01149,0,0.05,0.05,inf
+metro,1/20,3,7,operator,NO-GO,0,0,web:temporal.xyz,0.003625,0,0,0,0
+metro,1/20,3,7,hosting,NO-GO,0,0,SuperteamDE x Staking Facilities | Public Goods Validator (Ehdn9Ldj),0.0005307,0,0,0,0
+metro,1/20,3,7,validator,NO-GO,0,0,P2P.org Turbo (xBLpiTwu),0.001284,0,0,0,0
+metro,1/20,5,3,operator,GO,4,12,web:kraken.com,0.03221,3.55,211.1,207.5,59.46
+metro,1/20,5,3,hosting,GO,8,12,AS16125 UAB Cherry Servers,0.04735,10.95,670.8,659.8,61.26
+metro,1/20,5,3,validator,GO,3,11,Kraken 2 (51JBzSTU),0.02343,1.45,202.5,201.1,139.7
+metro,1/20,5,5,operator,weak,0,1,web:kraken.com,0.03221,0,19.8,19.8,inf
+metro,1/20,5,5,hosting,GO,1,2,AS16125 UAB Cherry Servers,0.04735,0,121.4,121.4,inf
+metro,1/20,5,5,validator,weak,0,1,Kraken 2 (51JBzSTU),0.02343,0,19.25,19.25,inf
+metro,1/20,5,7,operator,NO-GO,0,0,web:kraken.com,0.03221,0,0.05,0.05,inf
+metro,1/20,5,7,hosting,NO-GO,0,0,AS16125 UAB Cherry Servers,0.04735,0,0.15,0.15,inf
+metro,1/20,5,7,validator,NO-GO,0,0,P2P.org Turbo (xBLpiTwu),0.001284,0,0,0,0
+metro,1/20,7,3,operator,GO,4,15,web:kraken.com,0.03221,3.55,236.7,233.1,66.68
+metro,1/20,7,3,hosting,GO,9,12,AS16125 UAB Cherry Servers,0.04735,10.95,695.3,684.3,63.5
+metro,1/20,7,3,validator,GO,3,13,Kraken 2 (51JBzSTU),0.02343,1.45,225.9,224.5,155.8
+metro,1/20,7,5,operator,weak,0,1,web:kraken.com,0.03221,0,31.15,31.15,inf
+metro,1/20,7,5,hosting,GO,1,3,AS16125 UAB Cherry Servers,0.04735,0,172.5,172.5,inf
+metro,1/20,7,5,validator,weak,0,1,Kraken 2 (51JBzSTU),0.02343,0,30.65,30.65,inf
+metro,1/20,7,7,operator,NO-GO,0,0,web:kraken.com,0.03221,0,3.65,3.65,inf
+metro,1/20,7,7,hosting,weak,0,1,AS16125 UAB Cherry Servers,0.04735,0,30.4,30.4,inf
+metro,1/20,7,7,validator,NO-GO,0,0,Kraken 2 (51JBzSTU),0.02343,0,3.55,3.55,inf
+metro,1/10,3,3,operator,weak,0,5,alias:Figment,0.05958,21.8,59.95,38.15,2.75
+metro,1/10,3,3,hosting,weak,0,9,AS395201 Allnodes Inc,0.08453,57.45,132.1,74.6,2.299
+metro,1/10,3,3,validator,weak,0,4,binance staking (3N7s9zXM),0.02934,2.65,23.25,20.6,8.774
+metro,1/10,3,5,operator,NO-GO,0,0,alias:Figment,0.05958,0.05,0.45,0.4,9
+metro,1/10,3,5,hosting,NO-GO,0,0,AS395201 Allnodes Inc,0.08453,0.5,1.35,0.85,2.7
+metro,1/10,3,5,validator,NO-GO,0,0,no name (AZoCYB4V),0.009528,0,0.05,0.05,inf
+metro,1/10,3,7,operator,NO-GO,0,0,web:temporal.xyz,0.003625,0,0,0,0
+metro,1/10,3,7,hosting,NO-GO,0,0,SuperteamDE x Staking Facilities | Public Goods Validator (Ehdn9Ldj),0.0005307,0,0,0,0
+metro,1/10,3,7,validator,NO-GO,0,0,P2P.org Turbo (xBLpiTwu),0.001284,0,0,0,0
+metro,1/10,5,3,operator,GO,1,5,alias:Figment,0.05958,21.8,80.45,58.65,3.69
+metro,1/10,5,3,hosting,weak,0,11,AS395201 Allnodes Inc,0.08453,57.45,166.6,109.1,2.899
+metro,1/10,5,3,validator,weak,0,5,binance staking (3N7s9zXM),0.02934,2.65,44,41.35,16.6
+metro,1/10,5,5,operator,NO-GO,0,0,alias:Figment,0.05958,0.05,0.95,0.9,19
+metro,1/10,5,5,hosting,NO-GO,0,0,AS395201 Allnodes Inc,0.08453,0.5,3,2.5,6
+metro,1/10,5,5,validator,NO-GO,0,0,Upbit Staking (GHViLgbr),0.01405,0,0.3,0.3,inf
+metro,1/10,5,7,operator,NO-GO,0,0,web:temporal.xyz,0.003625,0,0,0,0
+metro,1/10,5,7,hosting,NO-GO,0,0,SuperteamDE x Staking Facilities | Public Goods Validator (Ehdn9Ldj),0.0005307,0,0,0,0
+metro,1/10,5,7,validator,NO-GO,0,0,P2P.org Turbo (xBLpiTwu),0.001284,0,0,0,0
+metro,1/10,7,3,operator,GO,2,6,alias:Figment,0.05958,21.8,89.4,67.6,4.101
+metro,1/10,7,3,hosting,GO,3,12,AS395201 Allnodes Inc,0.08453,57.45,189.6,132.1,3.3
+metro,1/10,7,3,validator,GO,1,6,binance staking (3N7s9zXM),0.02934,2.65,56.3,53.65,21.25
+metro,1/10,7,5,operator,NO-GO,0,0,alias:Figment,0.05958,0.05,1.25,1.2,25
+metro,1/10,7,5,hosting,NO-GO,0,0,AS395201 Allnodes Inc,0.08453,0.5,4.4,3.9,8.8
+metro,1/10,7,5,validator,NO-GO,0,0,binance staking (3N7s9zXM),0.02934,0.05,0.7,0.65,14
+metro,1/10,7,7,operator,NO-GO,0,0,alias:Figment,0.05958,0,0.05,0.05,inf
+metro,1/10,7,7,hosting,NO-GO,0,0,AS395201 Allnodes Inc,0.08453,0,0.1,0.1,inf
+metro,1/10,7,7,validator,NO-GO,0,0,P2P.org Turbo (xBLpiTwu),0.001284,0,0,0,0
+metro,3/20,3,3,operator,weak,0,4,alias:Figment,0.05958,21.8,65.05,43.25,2.984
+metro,3/20,3,3,hosting,weak,0,6,AS395201 Allnodes Inc,0.08453,57.45,142.2,84.7,2.474
+metro,3/20,3,3,validator,weak,0,4,binance staking (3N7s9zXM),0.02934,2.65,31.4,28.75,11.85
+metro,3/20,3,5,operator,NO-GO,0,0,alias:Figment,0.05958,0.05,0.3,0.25,6
+metro,3/20,3,5,hosting,NO-GO,0,0,AS395201 Allnodes Inc,0.08453,0.5,1.85,1.35,3.7
+metro,3/20,3,5,validator,NO-GO,0,0,Helius (he1iusun),0.03968,0.05,0.1,0.05,2
+metro,3/20,3,7,operator,NO-GO,0,0,web:temporal.xyz,0.003625,0,0,0,0
+metro,3/20,3,7,hosting,NO-GO,0,0,AS395201 Allnodes Inc,0.08453,0,0.05,0.05,inf
+metro,3/20,3,7,validator,NO-GO,0,0,P2P.org Turbo (xBLpiTwu),0.001284,0,0,0,0
+metro,3/20,5,3,operator,GO,1,4,alias:Figment,0.05958,21.8,86.05,64.25,3.947
+metro,3/20,5,3,hosting,GO,2,9,AS395201 Allnodes Inc,0.08453,57.45,180.8,123.4,3.148
+metro,3/20,5,3,validator,weak,0,4,binance staking (3N7s9zXM),0.02934,2.65,51.25,48.6,19.34
+metro,3/20,5,5,operator,NO-GO,0,0,alias:Figment,0.05958,0.05,1.15,1.1,23
+metro,3/20,5,5,hosting,NO-GO,0,0,AS395201 Allnodes Inc,0.08453,0.5,3.85,3.35,7.7
+metro,3/20,5,5,validator,NO-GO,0,0,binance staking (3N7s9zXM),0.02934,0.05,0.55,0.5,11
+metro,3/20,5,7,operator,NO-GO,0,0,web:temporal.xyz,0.003625,0,0,0,0
+metro,3/20,5,7,hosting,NO-GO,0,0,AS395201 Allnodes Inc,0.08453,0,0.05,0.05,inf
+metro,3/20,5,7,validator,NO-GO,0,0,P2P.org Turbo (xBLpiTwu),0.001284,0,0,0,0
+metro,3/20,7,3,operator,GO,2,4,alias:Figment,0.05958,21.8,96.6,74.8,4.431
+metro,3/20,7,3,hosting,GO,3,9,AS395201 Allnodes Inc,0.08453,57.45,195.3,137.9,3.4
+metro,3/20,7,3,validator,GO,1,4,binance staking (3N7s9zXM),0.02934,2.65,57.2,54.55,21.58
+metro,3/20,7,5,operator,NO-GO,0,0,alias:Figment,0.05958,0.05,1.3,1.25,26
+metro,3/20,7,5,hosting,NO-GO,0,0,AS395201 Allnodes Inc,0.08453,0.5,4.75,4.25,9.5
+metro,3/20,7,5,validator,NO-GO,0,0,binance staking (3N7s9zXM),0.02934,0.05,0.65,0.6,13
+metro,3/20,7,7,operator,NO-GO,0,0,web:temporal.xyz,0.003625,0,0,0,0
+metro,3/20,7,7,hosting,NO-GO,0,0,AS395201 Allnodes Inc,0.08453,0,0.15,0.15,inf
+metro,3/20,7,7,validator,NO-GO,0,0,P2P.org Turbo (xBLpiTwu),0.001284,0,0,0,0
+jitter50,1/20,3,3,operator,GO,6,17,alias:Figment,0.05958,21.8,575.6,553.9,26.41
+jitter50,1/20,3,3,hosting,GO,7,15,AS16125 UAB Cherry Servers,0.04735,10.95,907.8,896.8,82.9
+jitter50,1/20,3,3,validator,GO,7,19,Figment (CcaHc2L4),0.03762,5.9,452.4,446.5,76.67
+jitter50,1/20,3,5,operator,weak,0,1,alias:Figment,0.05958,0.05,11.55,11.5,231
+jitter50,1/20,3,5,hosting,NO-GO,0,0,AS395201 Allnodes Inc,0.08453,0.5,9.7,9.2,19.4
+jitter50,1/20,3,5,validator,NO-GO,0,0,Figment (CcaHc2L4),0.03762,0,1.05,1.05,inf
+jitter50,1/20,3,7,operator,NO-GO,0,0,web:temporal.xyz,0.003625,0,0,0,0
+jitter50,1/20,3,7,hosting,NO-GO,0,0,AS395201 Allnodes Inc,0.08453,0,0.25,0.25,inf
+jitter50,1/20,3,7,validator,NO-GO,0,0,P2P.org Turbo (xBLpiTwu),0.001284,0,0,0,0
+jitter50,1/20,5,3,operator,GO,9,24,alias:Figment,0.05958,21.8,644.5,622.7,29.56
+jitter50,1/20,5,3,hosting,GO,10,16,AS16125 UAB Cherry Servers,0.04735,10.95,758.6,747.6,69.28
+jitter50,1/20,5,3,validator,GO,10,26,Figment (CcaHc2L4),0.03762,5.9,489.6,483.7,82.97
+jitter50,1/20,5,5,operator,GO,1,5,alias:Figment,0.05958,0.05,126.5,126.5,2530
+jitter50,1/20,5,5,hosting,GO,2,6,AS16125 UAB Cherry Servers,0.04735,0,364.8,364.8,inf
+jitter50,1/20,5,5,validator,GO,1,5,Figment (CcaHc2L4),0.03762,0,110.9,110.9,inf
+jitter50,1/20,5,7,operator,NO-GO,0,0,alias:Figment,0.05958,0,2.65,2.65,inf
+jitter50,1/20,5,7,hosting,NO-GO,0,0,AS16125 UAB Cherry Servers,0.04735,0,3,3,inf
+jitter50,1/20,5,7,validator,NO-GO,0,0,Figment (CcaHc2L4),0.03762,0,0.1,0.1,inf
+jitter50,1/20,7,3,operator,GO,10,25,alias:Figment,0.05958,21.8,688.9,667.1,31.6
+jitter50,1/20,7,3,hosting,GO,11,16,AS16125 UAB Cherry Servers,0.04735,10.95,690.4,679.4,63.05
+jitter50,1/20,7,3,validator,GO,10,26,Figment (CcaHc2L4),0.03762,5.9,521,515.1,88.31
+jitter50,1/20,7,5,operator,GO,1,6,alias:Figment,0.05958,0.05,165.4,165.4,3309
+jitter50,1/20,7,5,hosting,GO,4,7,AS16125 UAB Cherry Servers,0.04735,0,342.1,342.1,inf
+jitter50,1/20,7,5,validator,GO,1,7,Figment (CcaHc2L4),0.03762,0,145.8,145.8,inf
+jitter50,1/20,7,7,operator,weak,0,1,alias:Figment,0.05958,0,37.15,37.15,inf
+jitter50,1/20,7,7,hosting,GO,2,2,AS16125 UAB Cherry Servers,0.04735,0,193.8,193.8,inf
+jitter50,1/20,7,7,validator,weak,0,1,Figment (CcaHc2L4),0.03762,0,34.65,34.65,inf
+jitter50,1/10,3,3,operator,GO,2,9,alias:Figment,0.05958,21.8,259.9,238.1,11.92
+jitter50,1/10,3,3,hosting,GO,6,11,AS16125 UAB Cherry Servers,0.04735,10.95,352.2,341.2,32.16
+jitter50,1/10,3,3,validator,GO,2,10,Figment (CcaHc2L4),0.03762,5.9,221.7,215.8,37.58
+jitter50,1/10,3,5,operator,NO-GO,0,0,alias:Figment,0.05958,0.05,2.1,2.05,42
+jitter50,1/10,3,5,hosting,NO-GO,0,0,AS395201 Allnodes Inc,0.08453,0.5,3.75,3.25,7.5
+jitter50,1/10,3,5,validator,NO-GO,0,0,Figment (CcaHc2L4),0.03762,0,0.4,0.4,inf
+jitter50,1/10,3,7,operator,NO-GO,0,0,web:temporal.xyz,0.003625,0,0,0,0
+jitter50,1/10,3,7,hosting,NO-GO,0,0,AS395201 Allnodes Inc,0.08453,0,0.05,0.05,inf
+jitter50,1/10,3,7,validator,NO-GO,0,0,P2P.org Turbo (xBLpiTwu),0.001284,0,0,0,0
+jitter50,1/10,5,3,operator,GO,3,13,alias:Figment,0.05958,21.8,318.6,296.8,14.61
+jitter50,1/10,5,3,hosting,GO,6,12,AS16125 UAB Cherry Servers,0.04735,10.95,439.8,428.8,40.16
+jitter50,1/10,5,3,validator,GO,3,13,Figment (CcaHc2L4),0.03762,5.9,275.4,269.5,46.68
+jitter50,1/10,5,5,operator,weak,0,1,alias:Figment,0.05958,0.05,28.2,28.15,564
+jitter50,1/10,5,5,hosting,GO,1,2,AS16125 UAB Cherry Servers,0.04735,0,50.45,50.45,inf
+jitter50,1/10,5,5,validator,weak,0,1,Figment (CcaHc2L4),0.03762,0,25.55,25.55,inf
+jitter50,1/10,5,7,operator,NO-GO,0,0,alias:Figment,0.05958,0,0.15,0.15,inf
+jitter50,1/10,5,7,hosting,NO-GO,0,0,AS395201 Allnodes Inc,0.08453,0,0.25,0.25,inf
+jitter50,1/10,5,7,validator,NO-GO,0,0,P2P.org Turbo (xBLpiTwu),0.001284,0,0,0,0
+jitter50,1/10,7,3,operator,GO,4,13,alias:Figment,0.05958,21.8,350.1,328.2,16.06
+jitter50,1/10,7,3,hosting,GO,7,14,AS16125 UAB Cherry Servers,0.04735,10.95,483.4,472.4,44.15
+jitter50,1/10,7,3,validator,GO,4,13,Figment (CcaHc2L4),0.03762,5.9,303.2,297.3,51.39
+jitter50,1/10,7,5,operator,weak,0,1,alias:Figment,0.05958,0.05,41.9,41.85,838
+jitter50,1/10,7,5,hosting,GO,2,3,AS16125 UAB Cherry Servers,0.04735,0,73.4,73.4,inf
+jitter50,1/10,7,5,validator,weak,0,1,Figment (CcaHc2L4),0.03762,0,39.65,39.65,inf
+jitter50,1/10,7,7,operator,NO-GO,0,0,alias:Figment,0.05958,0,5.1,5.1,inf
+jitter50,1/10,7,7,hosting,NO-GO,0,0,AS16276 OVH SAS,0.05939,0,8.7,8.7,inf
+jitter50,1/10,7,7,validator,NO-GO,0,0,Figment (CcaHc2L4),0.03762,0,4.6,4.6,inf
+jitter50,3/20,3,3,operator,GO,2,6,alias:Figment,0.05958,21.8,157.6,135.8,7.229
+jitter50,3/20,3,3,hosting,GO,3,10,AS16276 OVH SAS,0.05939,21.9,194,172.1,8.858
+jitter50,3/20,3,3,validator,GO,2,7,Figment (CcaHc2L4),0.03762,5.9,126.7,120.8,21.47
+jitter50,3/20,3,5,operator,NO-GO,0,0,alias:Figment,0.05958,0.05,1.35,1.3,27
+jitter50,3/20,3,5,hosting,NO-GO,0,0,AS395201 Allnodes Inc,0.08453,0.5,2.6,2.1,5.2
+jitter50,3/20,3,5,validator,NO-GO,0,0,Figment (CcaHc2L4),0.03762,0,0.3,0.3,inf
+jitter50,3/20,3,7,operator,NO-GO,0,0,Helius (he1iusun),0.03968,0,0.05,0.05,inf
+jitter50,3/20,3,7,hosting,NO-GO,0,0,SuperteamDE x Staking Facilities | Public Goods Validator (Ehdn9Ldj),0.0005307,0,0,0,0
+jitter50,3/20,3,7,validator,NO-GO,0,0,Helius (he1iusun),0.03968,0,0.05,0.05,inf
+jitter50,3/20,5,3,operator,GO,2,8,alias:Figment,0.05958,21.8,215.7,193.8,9.892
+jitter50,3/20,5,3,hosting,GO,5,10,AS16276 OVH SAS,0.05939,21.9,244.6,222.7,11.17
+jitter50,3/20,5,3,validator,GO,2,9,Figment (CcaHc2L4),0.03762,5.9,173.9,168,29.48
+jitter50,3/20,5,5,operator,NO-GO,0,0,alias:Figment,0.05958,0.05,9.85,9.8,197
+jitter50,3/20,5,5,hosting,weak,0,1,AS16276 OVH SAS,0.05939,0.1,13.5,13.4,135
+jitter50,3/20,5,5,validator,NO-GO,0,0,Figment (CcaHc2L4),0.03762,0,7.7,7.7,inf
+jitter50,3/20,5,7,operator,NO-GO,0,0,alias:Figment,0.05958,0,0.05,0.05,inf
+jitter50,3/20,5,7,hosting,NO-GO,0,0,AS395201 Allnodes Inc,0.08453,0,0.15,0.15,inf
+jitter50,3/20,5,7,validator,NO-GO,0,0,P2P.org Turbo (xBLpiTwu),0.001284,0,0,0,0
+jitter50,3/20,7,3,operator,GO,3,9,alias:Figment,0.05958,21.8,234.7,212.9,10.77
+jitter50,3/20,7,3,hosting,GO,6,10,AS16276 OVH SAS,0.05939,21.9,260,238.1,11.87
+jitter50,3/20,7,3,validator,GO,3,10,Figment (CcaHc2L4),0.03762,5.9,188.2,182.3,31.9
+jitter50,3/20,7,5,operator,weak,0,1,alias:Figment,0.05958,0.05,13.65,13.6,273
+jitter50,3/20,7,5,hosting,weak,0,1,AS16276 OVH SAS,0.05939,0.1,20.95,20.85,209.5
+jitter50,3/20,7,5,validator,weak,0,1,Figment (CcaHc2L4),0.03762,0,11.8,11.8,inf
+jitter50,3/20,7,7,operator,NO-GO,0,0,alias:Figment,0.05958,0,0.85,0.85,inf
+jitter50,3/20,7,7,hosting,NO-GO,0,0,AS16276 OVH SAS,0.05939,0,1.15,1.15,inf
+jitter50,3/20,7,7,validator,NO-GO,0,0,Figment (CcaHc2L4),0.03762,0,0.7,0.7,inf

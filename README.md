@@ -24,8 +24,8 @@ docs/             data.md (snapshot report), sweep.md (CLI + C1), data_notes.md
 - Location validity and radii pinned to the SIMD-0674 published vectors.
 - Reorder checked against a second literal transcription of the spec (160 cases) and
   against the Firedancer `test_leaders_geo.c::test_golden()` hash, **reproduced bit for
-  bit at RUN_LENGTH 7** (the SIMD text says 3, Firedancer ships 7: this repo defaults to 3
-  and takes `--run-length 7`).
+  bit at RUN_LENGTH 7** (the SIMD text says 3; Firedancer's code uses 7, pending the SIMD and not activated:
+  this repo defaults to 3 and takes `--run-length 7`).
 - Base-schedule sampler differential-tested against Agave 4.4.2 (`tools/c1-diff`, bit-exact
   on 880 reference comparisons). On live mainnet data it is exact only up to post-snapshot
   reward crediting, see `docs/sweep.md` (C1b).

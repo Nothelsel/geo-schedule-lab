@@ -4,8 +4,8 @@
 //! schedule from the first 300 records of `epoch-stakes-454.bin`, with locations
 //! from `city_loc(i)`, for epoch 13 over 108,000 windows, reorders it, and
 //! compares the SHA-256 of the result with a constant. If this test passes, the
-//! crate agrees with the only shipping implementation of SIMD-0675, bit for bit,
-//! on the reference fixture.
+//! crate agrees with Firedancer's implementation of SIMD-0675 (not activated),
+//! bit for bit, on the reference fixture.
 
 use geo_core::{Params, ReorderRng, Validator};
 use sha2::{Digest, Sha256};
